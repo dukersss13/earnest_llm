@@ -1,11 +1,11 @@
-from llm.earnest import Earnest
+from llm.ncltg import WebQA
 import gradio as gr
 
 
-earnest = Earnest()
+rag_agent = WebQA()
 
 def predict(message, history):
-    response = earnest.ask(message)
+    response = rag_agent.ask(message)
 
     return response
 
